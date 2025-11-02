@@ -1,5 +1,21 @@
+*{
+  color: white;
+}
+
 .App {
   text-align: center;
+}
+
+.input{
+  color: white;
+}
+
+body {
+  background-color: #282c34;
+}
+
+ul {
+  list-style: none;
 }
 
 .App-logo {
